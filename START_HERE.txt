@@ -1,0 +1,24 @@
+=== Инструкция по запуску проекта «Чудо Обувь» ===
+
+1. Распакуй архив chudo-obuv-project.zip в удобную папку (например, C:\Users\Кирилл\Downloads\chudo-obuv).
+2. Скопируй свои 31 PNG-фотографии обуви в папку:
+   public\images\products\
+   (Логотип logo.png, иконка favicon.ico и заглушка picture.png уже на месте.)
+3. Создай в PostgreSQL (pgAdmin 4) пустую базу данных с именем: chudo_obuv
+4. Скопируй файл .env.example в .env и проверь пароль PostgreSQL (DB_PASSWORD).
+5. Выполни в терминале (PowerShell) в папке проекта:
+   composer install
+   php artisan key:generate
+   php artisan migrate:fresh --seed
+   php artisan serve
+6. Открой в браузере: http://127.0.0.1:8000
+
+=== Тестовые учётные записи (пароль у всех: password123) ===
+Вход работает по логину, e-mail или телефону:
+
+- Администратор:
+  Логин: isivanov | E-mail: isivanov@chudo-obuv.ru | Тел: +79001000001
+- Менеджер:
+  Логин: papetrov | E-mail: papetrov@chudo-obuv.ru | Тел: +79001000002
+- Авторизованный пользователь:
+  Логин: asidorova | E-mail: asidorova@chudo-obuv.ru | Тел: +79001000003
